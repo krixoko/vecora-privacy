@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy for Vecora: SVG Viewer &amp; Converter</title>
+  <link rel="canonical" href="https://krixoko.github.io/vecora-privacy/">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/vecora-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/vecora-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/vecora-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FFFFFF;
+      --surface: #F4F4F4;
+      --fg: #111111;
+      --muted: #6B6B6B;
+      --accent: #1A4BE0;
+      --hairline: rgba(17, 17, 17, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --surface: #1E1E1E;
+        --fg: #FFFFFF;
+        --muted: #9A9A9A;
+        --accent: #8FA9FF;
+        --hairline: rgba(255, 255, 255, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="de.html" hreflang="de">Deutsch</a></nav>
+<main>
+  <h1>Privacy policy for Vecora: SVG Viewer &amp; Converter</h1>
+  <p class="meta">Last updated 4 December 2026</p>
+
+  <h2>Controller and contact</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Germany<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Local vector and image processing</h2>
+  <p>Vecora: SVG Viewer &amp; Converter opens, previews, edits, traces, optimizes, encrypts, and converts all files (including SVG, SVGZ, DXF, EPS, HPGL/PLT, Lottie JSON, Android VectorDrawable XML, PDF, and raster images) strictly offline and locally on your Android device. Vecora requires no user account, uses Android's Storage Access Framework (SAF) and MediaStore instead of requesting broad storage permissions, and never uploads your files, code, passwords, favorites, tags, or thumbnails to a developer server. Preferences, recent file references, library indexes, and cached thumbnails are stored exclusively in private app storage on your device.</p>
+
+  <h2>Permissions used on device</h2>
+  <ul>
+    <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used exclusively by Google AdMob, Google User Messaging Platform (UMP), and Google Play Billing. Your SVG/CAD/image files are rendered in a network-blocked sandbox and are never transmitted over the internet.</li>
+    <li><strong>Background batch conversion (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>):</strong> Used by Android WorkManager solely when you run a multi-file batch conversion so large export queues finish reliably in the background.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission on Android 13+ used to display local progress notifications during active background batch conversions.</li>
+  </ul>
+
+  <h2>Advertising and consent</h2>
+  <p>In the free version, Vecora displays one adaptive Google AdMob banner strictly on the home screen (never inside the vector viewer, code editor, image tracer, or export screens, and without interstitial ads). Google may process IP addresses, approximate location, device or advertising identifiers, ad interactions, and diagnostics to deliver, measure, and protect ads. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">Google’s explanation of data use on partner apps</a>.</p>
+  <p>Google User Messaging Platform checks consent requirements on startup and determines ad eligibility based on region and your choices under Article 6(1)(a) GDPR. Where consent options apply, you can review or withdraw them at any time under <strong>Settings → Privacy &amp; consent options</strong>.</p>
+
+  <h2>One-time purchase (Vecora Pro)</h2>
+  <p>Google Play processes the optional <em>Vecora Pro</em> lifetime one-time purchase (<code>vecora_pro</code>) through your Google Play account. Vecora receives only the purchase verification and entitlement status needed to remove the banner ad permanently and unlock unlimited batch queues, 24-color image-to-SVG tracing, and Android/iOS/Favicon icon packs under Article 6(1)(b) GDPR. Payment details remain with Google Play.</p>
+
+  <h2>Deletion, children, and rights</h2>
+  <p>You can clear recent files, indexed folders, export history, and the thumbnail cache directly inside Vecora, or delete all private app data at any time via Android app settings or by uninstalling the app. Vecora is not directed at children under 13 (or the applicable local minimum age).</p>
+  <p>GitHub Pages hosts this page and processes technical connection metadata such as IP addresses without first-party analytics or advertising scripts. If you email the controller, your address and message are processed solely to handle your inquiry. Under the GDPR you have rights of access, rectification, erasure, restriction, data portability, objection, and complaint to a supervisory authority.</p>
+</main>
+</body>
+</html>
